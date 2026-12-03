@@ -12,7 +12,7 @@ The window sits just above the Conquest of Azeroth blocks: in every family, the 
 
 | Space | Numbers | Module in block k (start S = 580 000 + k × 10 000) |
 |---|---|---|
-| everything else (items, spells, creatures, quests, texts, loot, DBC rows…) | n | S to S + 9 999 |
+| everything else (items, spells, creatures, quests, texts, loot, spell groups, DBC rows…) | n | S to S + 9 999 |
 | gameobject templates, gossip menus, pools | n × 10 (+ 0-9) | S × 10 to S × 10 + 99 999 |
 | creature and gameobject spawns (guid) | 6 000 000 + k × 100 000 + rank | 6 000 000 + k × 100 000, 100 000 guids |
 | waypoint_data paths | guid × 10 + point | the module's guids × 10 |
@@ -85,6 +85,8 @@ A module's cleanup clauses (`DELETE ... BETWEEN`, the installer's `where`) stop 
 mod-forever-ui moves into its block: its statistics (achievements 6137-64300, criteria 64301-64321) collided with Conquest of Azeroth's achievement block (4 825-25 611); they take the limited-space rule (or n once widened).
 
 mod-coa-classes keeps Conquest of Azeroth's numbers for CoA content (renumbered in CoA's blocks). What the module adds itself from 23/11/2026 on takes block 18 (760 000-769 999, game object templates 7 600 000-7 699 999, spawn guids 7 800 000-7 899 999). What it added before that date is installed and does not move (a frozen number is never changed, additions only): the registry reserves these series to it (23/11/2026).
+
+Spell groups (`spell_group`, `spell_group_stack_rules`): mod-coa-classes keeps Conquest of Azeroth's group numbers, which lie far above AzerothCore's (2 000 180, 2 110 003…), except a group whose number lies in the stock game's range, where a later group of AzerothCore could take it: such a group takes a number of block 18. 03/12/2026, Maitre's card of 17:53:23 (« Oui, un numéro à nous »): the Sun Cleric's group 1131 (CoA's « one active Vow per caster ») becomes **760 000**, the first spell group of block 18. Declared in mod-coa-classes, `tools/coa_exceptions.json`, `27.spell_groups_moved`. The classes installed before keep CoA's numbers in that range (read on 03/12/2026 in their SQL files: 1127, 1128, 1133, 1135, 1150-1152, 1154, 1160, 1170-1172 and 1210, of classes 12, 14, 16, 18, 19, 22 and 26); whether they move too is a question put to Maitre, not decided.
 
 | Series kept by mod-coa-classes | Numbers | Installed on 23/11/2026 | Where in `id_ranges.json` |
 |---|---|---|---|

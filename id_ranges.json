@@ -7,7 +7,7 @@
     "blocks": 30
   },
   "rules": {
-    "n": "S = 580000 + k * 10000 ; S to S + 9999 (items, spells, creatures, quests, texts, loot, DBC rows, WorldMapArea, WorldMapOverlay)",
+    "n": "S = 580000 + k * 10000 ; S to S + 9999 (items, spells, creatures, quests, texts, loot, spell groups, DBC rows, WorldMapArea, WorldMapOverlay)",
     "x10": "n * 10 (+ 0-9) for gameobject_template, gossip_menu, pool_template : S * 10 to S * 10 + 99999",
     "guid": "6000000 + k * 100000 + rank for creature and gameobject spawns (100000 guids)",
     "waypoint": "guid * 10 + point for waypoint_data",
