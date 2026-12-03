@@ -12,7 +12,7 @@ The window sits just above the Conquest of Azeroth blocks: in every family, the 
 
 | Space | Numbers | Module in block k (start S = 580 000 + k × 10 000) |
 |---|---|---|
-| everything else (items, spells, creatures, quests, texts, loot, spell groups, DBC rows…) | n | S to S + 9 999 |
+| everything else (items, spells, creatures, quests, texts, loot, spell groups (see Spell groups), DBC rows…) | n | S to S + 9 999 |
 | gameobject templates, gossip menus, pools | n × 10 (+ 0-9) | S × 10 to S × 10 + 99 999 |
 | creature and gameobject spawns (guid) | 6 000 000 + k × 100 000 + rank | 6 000 000 + k × 100 000, 100 000 guids |
 | waypoint_data paths | guid × 10 + point | the module's guids × 10 |
@@ -86,7 +86,21 @@ mod-forever-ui moves into its block: its statistics (achievements 6137-64300, cr
 
 mod-coa-classes keeps Conquest of Azeroth's numbers for CoA content (renumbered in CoA's blocks). What the module adds itself from 23/11/2026 on takes block 18 (760 000-769 999, game object templates 7 600 000-7 699 999, spawn guids 7 800 000-7 899 999). What it added before that date is installed and does not move (a frozen number is never changed, additions only): the registry reserves these series to it (23/11/2026).
 
-Spell groups (`spell_group`, `spell_group_stack_rules`): mod-coa-classes keeps Conquest of Azeroth's group numbers, which lie far above AzerothCore's (2 000 180, 2 110 003…), except a group whose number lies in the stock game's range, where a later group of AzerothCore could take it: such a group takes a number of block 18. 03/12/2026, Maitre's card of 17:53:23 (« Oui, un numéro à nous »): the Sun Cleric's group 1131 (CoA's « one active Vow per caster ») becomes **760 000**, the first spell group of block 18. Declared in mod-coa-classes, `tools/coa_exceptions.json`, `27.spell_groups_moved`. The classes installed before keep CoA's numbers in that range (read on 03/12/2026 in their SQL files: 1127, 1128, 1133, 1135, 1150-1152, 1154, 1160, 1170-1172 and 1210, of classes 12, 14, 16, 18, 19, 22 and 26); whether they move too is a question put to Maitre, not decided.
+## Spell groups
+
+`spell_group.id`, `spell_group_stack_rules.group_id`, and a negative `spell_group.spell_id` (a group nested in another). Until 03/12/2026 neither this registry nor the frozen table of mod-coa-classes covered them (the table renumbers `spell_id` only), and the installer's `--check-ids` reads only the window and the old window: the Sun Cleric took CoA's 1131, just above AzerothCore's groups, unseen (audit of 03/12/2026, C C8). Section asked by Maitre on 03/12/2026 (relayed by the coordinator at 17:19:04Z, agreed at 17:19:40Z).
+
+| Numbers | Whose | Rule |
+|---|---|---|
+| 1-99 999 | AzerothCore | its base dump reaches 1 126 (read on 03/12/2026) and its updates still add groups (1 114, 1 124-1 126 in 2026); the rest is a margin. A module never writes a group of its own there; it may write members or nested groups INTO a group of AzerothCore's, as Conquest of Azeroth does (1 083, Single Intellect Buffs) |
+| S to S + 9 999 of the module's block (rule n) | the module | a group a module makes, or a group of Conquest of Azeroth's that lay in AzerothCore's range |
+| 2 000 000 and above | Conquest of Azeroth (mod-coa-classes) | CoA's own groups keep CoA's numbers, as its game object templates: the core's code names some of them (2 000 180-2 000 184, core patch 0039, the raid auras) |
+
+mod-coa-classes, block 18:
+- **760 000**: the Sun Cleric's group, CoA's 1131 (« one active Vow per caster »). Maitre's card of 03/12/2026 17:53:23 (« Oui, un numéro à nous »). Declared in `tools/coa_exceptions.json`, `27.spell_groups_moved`.
+- **To move after the relance 74** (Maitre's card of 03/12/2026 18:17:23, « Oui, après la 74 »; in the same separate relance as the three stock rows of `spell_dbc`): the groups of CoA's that the installed classes write in AzerothCore's range, with their stacking rules: 1127, 1128, 1133, 1135, 1150, 1151, 1152, 1154, 1160, 1170, 1171, 1172 and 1210 of classes 12, 14, 16, 18, 19, 22 and 26 (read on 03/12/2026 in their SQL files: 13 distinct numbers, 1133 written by classes 12, 16 and 18; the card says 14), and 111010 of class 16 (found by the trial's check on 03/12/2026, between AzerothCore's margin and CoA's range; added by the coordinator at 17:22:40Z as the same card's application). Their new numbers are given then.
+
+The trial of mod-coa-classes holds this rule (`tools/check_spell_groups.py`): every group a class file writes is AzerothCore's (in its base or its updates), in the module's block, or 2 000 000 and above; a group of the list above is listed until its move, any other one is a fault.
 
 | Series kept by mod-coa-classes | Numbers | Installed on 23/11/2026 | Where in `id_ranges.json` |
 |---|---|---|---|

@@ -35,6 +35,24 @@
     "modules": "the names of the modules (installer.json \"module\") entitled to the block; a module may be named in several blocks; \"shared\": true opens the block to every module",
     "series": "numbers outside the window that a block keeps because they were installed before the rule (a frozen number does not move): [{first, last, what}] of the block; nobody else may take them"
   },
+  "spell_groups": {
+    "what": "spell_group.id, spell_group_stack_rules.group_id and a negative spell_group.spell_id (a nested group); ID_RANGES.md, section Spell groups (03/12/2026)",
+    "stock_up_to": 99999,
+    "stock": "1-99999: AzerothCore's groups (its base reaches 1126 on 03/12/2026) and a margin; a module writes members into AzerothCore's groups, never a group of its own there",
+    "module_block": [760000, 769999],
+    "module_block_owner": "mod-coa-classes (block 18, rule n)",
+    "coa_from": 2000000,
+    "coa": "2000000 and above: Conquest of Azeroth's own groups keep CoA's numbers (the core names 2000180-2000184, core patch 0039)",
+    "moved": {
+      "1131": 760000
+    },
+    "moved_source": "Maitre's card of 03/12/2026 17:53:23 (the Sun Cleric's group; mod-coa-classes coa_exceptions.json 27.spell_groups_moved)",
+    "to_move": {
+      "groups": [1127, 1128, 1133, 1135, 1150, 1151, 1152, 1154, 1160, 1170, 1171, 1172, 1210, 111010],
+      "classes": [12, 14, 16, 18, 19, 22, 26],
+      "source": "Maitre's card of 03/12/2026 18:17:23, 'Oui, après la 74' (111010 of class 16 added by the coordinator at 17:22:40Z as the same card's application: found by check_spell_groups.py, between AzerothCore's margin and CoA's range): with their stacking rules, in the separate relance after the 74 (with the three stock rows of spell_dbc); new numbers given then; listed by mod-coa-classes tools/check_spell_groups.py until moved"
+    }
+  },
   "blocks": [
     {
       "k": 0,
