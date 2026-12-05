@@ -96,6 +96,15 @@ mod-coa-classes keeps Conquest of Azeroth's numbers for CoA content (renumbered 
 | S to S + 9 999 of the module's block (rule n) | the module | a group a module makes, or a group of Conquest of Azeroth's that lay in AzerothCore's range |
 | 2 000 000 and above | Conquest of Azeroth (mod-coa-classes) | CoA's own groups keep CoA's numbers, as its game object templates: the core's code names some of them (2 000 180-2 000 184, core patch 0039, the raid auras) |
 
+## Creature model rows
+
+`CreatureModelData.dbc`, server and client. The frozen table of mod-coa-classes has no family for it: a row of Conquest of Azeroth's keeps CoA's number when that number is free in the stock game (10 808, FacelessOne2, 05/12/2026). A row a module makes ITSELF takes a number of the module's block (rule n). The case that makes one: a creature display of CoA's leans on a STOCK model row that CoA changed; the stock row is never changed, the display is carried at CoA's number on a new row holding CoA's content (Maitre's card of 05/12/2026 11:20:35, « Celle de CoA, ligne neuve »).
+
+mod-coa-classes, block 18:
+- **760 000**: the content of CoA's row 3003 (`Creature\FacelessOne\FacelessOne.mdx`, model scale 1.11), for CoA's creature display 280 071 (Faceless Monstrosity, the Cultist's Blessing of Yogg-Saron). Read free on 05/12/2026 in the installed server table (1 345 rows, largest 515 104), the stock table (largest 3 440) and CoA's own table (35 501 rows, largest 901 224, nothing in 760 000-769 999). Not installed yet on that date (relance 78 prepared).
+
+## Spell groups, the module's numbers
+
 mod-coa-classes, block 18:
 - **760 000**: the Sun Cleric's group, CoA's 1131 (« one active Vow per caster »). Maitre's card of 03/12/2026 17:53:23 (« Oui, un numéro à nous »). Declared in `tools/coa_exceptions.json`, `27.spell_groups_moved`.
 - **To move after the relance 74** (Maitre's card of 03/12/2026 18:17:23, « Oui, après la 74 »; in the same separate relance as the three stock rows of `spell_dbc`): the groups of CoA's that the installed classes write in AzerothCore's range, with their stacking rules: 1127, 1128, 1133, 1135, 1150, 1151, 1152, 1154, 1160, 1170, 1171, 1172 and 1210 of classes 12, 14, 16, 18, 19, 22 and 26 (read on 03/12/2026 in their SQL files: 13 distinct numbers, 1133 written by classes 12, 16 and 18; the card says 14), and 111010 of class 16 (found by the trial's check on 03/12/2026, between AzerothCore's margin and CoA's range; added by the coordinator at 17:22:40Z as the same card's application). Their new numbers are given then.

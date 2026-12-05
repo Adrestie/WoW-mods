@@ -53,6 +53,16 @@
       "source": "Maitre's card of 03/12/2026 18:17:23, 'Oui, après la 74' (111010 of class 16 added by the coordinator at 17:22:40Z as the same card's application: found by check_spell_groups.py, between AzerothCore's margin and CoA's range): with their stacking rules, in the separate relance after the 74 (with the three stock rows of spell_dbc); new numbers given then; listed by mod-coa-classes tools/check_spell_groups.py until moved"
     }
   },
+  "creature_model_rows": {
+    "what": "CreatureModelData.dbc rows a module makes itself (server and client); ID_RANGES.md, section Creature model rows (05/12/2026)",
+    "stock_up_to": 3440,
+    "module_block": [760000, 769999],
+    "module_block_owner": "mod-coa-classes (block 18, rule n)",
+    "taken": {
+      "760000": "the content of CoA's row 3003 (FacelessOne, model scale 1.11), for CoA's creature display 280071 (Faceless Monstrosity): the stock row 3003 is not changed"
+    },
+    "taken_source": "Maitre's card of 05/12/2026 11:20:35 ('Celle de CoA, ligne neuve'); free on 05/12/2026 in the installed server table (1345 rows, largest 515104), the stock table (largest 3440) and CoA's table (35501 rows, largest 901224, nothing in 760000-769999)"
+  },
   "blocks": [
     {
       "k": 0,
