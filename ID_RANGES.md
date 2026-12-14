@@ -120,6 +120,8 @@ The trial of mod-coa-classes holds this rule (`tools/check_spell_groups.py`): ev
 | SkillLineAbility rows | 770 000-779 999 | 770000-772722 | block 19 |
 | game object spawns kept at Conquest of Azeroth's guids | 7 912 100-7 912 699 (in 7 900 000-7 999 999) | 7912102 | block 19 |
 
+14/12/2026, the Reaper (class 30 of mod-coa-classes, relance 112): no new family, block or number outside what is above. Its trainers are 2 362 034-2 362 037 and its creature spawns 9 918 000-9 918 015 (the series of the table); the spell groups it writes are all CoA's own and keep CoA's numbers (2 000 181, 2 000 184, 2 000 185, 2 100 001, 2 100 005-2 100 007, 2 110 002: 2 000 000 and above, Spell groups); no group in AzerothCore's range, no new `CreatureModelData` row. Read on 14/12/2026 in `data/sql/db-world/mod_coa_classes_30_reaper.sql`.
+
 Block 19 was mod-forever-ui's; that module used no number of it (read on 23/11/2026: its achievements and criteria are 6137-64321, its other numbers are texture file names) and takes block 20. A `series` is a range outside the window that a block keeps: `--check-ids` holds it as the block's own, and as another owner's for everyone else.
 
 Conquest of Azeroth's game object templates have no family in the frozen table and keep CoA's own numbers (9000140-9000149, 9301101-9301352): above the window, free in the stock game.
