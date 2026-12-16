@@ -51,9 +51,12 @@
       "1040": 760004,
       "1041": 760005,
       "1134": 760006,
-      "1139": 760007
+      "1139": 760007,
+      "1116": 760008,
+      "1138": 760009,
+      "1153": 760010
     },
-    "moved_source": "Maitre's card of 03/12/2026 17:53:23 (the Sun Cleric's group; mod-coa-classes coa_exceptions.json 27.spell_groups_moved); 1130 and 1137 of the Necromancer (class 23), 13/12/2026, by the same rule (annex D Z12, no new card: mod-coa-classes coa_exceptions.json 23.spell_groups_moved); 1039, 1040, 1041, 1134 and 1139 of the Witch Hunter (class 15), 15/12/2026, by the same rule (mod-coa-classes coa_exceptions.json 15.spell_groups_moved)",
+    "moved_source": "Maitre's card of 03/12/2026 17:53:23 (the Sun Cleric's group; mod-coa-classes coa_exceptions.json 27.spell_groups_moved); 1130 and 1137 of the Necromancer (class 23), 13/12/2026, by the same rule (annex D Z12, no new card: mod-coa-classes coa_exceptions.json 23.spell_groups_moved); 1039, 1040, 1041, 1134 and 1139 of the Witch Hunter (class 15), 15/12/2026, by the same rule (mod-coa-classes coa_exceptions.json 15.spell_groups_moved); 1116, 1138 and 1153 of the Venomancer (class 29), 16/12/2026, by the same rule (mod-coa-classes coa_exceptions.json 29.spell_groups_moved)",
     "to_move": {
       "groups": [1127, 1128, 1133, 1135, 1150, 1151, 1152, 1154, 1160, 1170, 1171, 1172, 1210, 111010],
       "classes": [12, 14, 16, 18, 19, 22, 26],
