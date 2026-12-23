@@ -32,6 +32,7 @@ AzerothCore modules for World of Warcraft 3.3.5a (Wrath of the Lich King).
 | [mod-arac](https://github.com/Adrestie/mod-arac) | All Races, All Classes: every playable race with every playable class, generated from the game's own files, so that the classes and races other mods add get every pair too. |
 | [mod-shared-professions](https://github.com/Adrestie/mod-shared-professions) | No limit of two primary professions, and professions shared across the account: each character gets the best skill and every recipe it could learn from the others. |
 | [mod-transmog-retail](https://github.com/Adrestie/mod-transmog-retail) | Transmogrification as in the modern game: appearances collected for the whole account, a Collections window with items and sets, a transmogrifier window with outfits, hidden slots and weapon illusions. |
+| [Nibelung-Weather](https://github.com/Adrestie/Nibelung-Weather) | The light, water and weather of WoW Forever in the 3.3.5a client: volumetric fog, god rays, a new ocean, rain, snow and sandstorms, with dense fog, showers and blizzards of its own. A WarcraftXL extension, client only. |
 
 Every module takes its identifiers from the registry in
 [ID_RANGES.md](ID_RANGES.md).
@@ -42,6 +43,7 @@ based on; mod-acp-fix is MIT for
 its own files and its changes, the files of ACP it carries staying under their
 authors' terms; mod-pvp-titles-ext is AGPL-3.0, like mod-pvp-titles, which it
 forks; mod-arac is AGPL-3.0, like heyitsbench/mod-arac, after which it is made;
+Nibelung-Weather is GPL-3.0-or-later, like WarcraftXL;
 the other modules are GPL-2.0-or-later, the licence of
 AzerothCore.
 
